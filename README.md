@@ -7,7 +7,7 @@
     <a href="mailto:erikpoyaoan10@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=flat-square&logo=gmail" alt="Email" />
     </a>
-    <a href="https://linkedin.com/in/your-linkedin-profile">
+    <a [href="https://linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/erik-christian-c-poyaoan-699a1632a/)">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
     </a>
   </p>
@@ -21,9 +21,7 @@ I am a motivated **Diploma in Information Technology** student at the **Polytech
 
 * 🔭 **I’m currently working on:** Full-stack web applications and Game Development logic.
 * 🌱 **I’m currently learning:** Backend Development (Express.js, Next.js) and AI Engineering.
-* 💼 **Experience:** Former Intern at Hacktiv Colab Inc. (ReactJS, TypeScript, Tailwind CSS).
-* 🎓 **Education:** Dean's & President's Lister at PUP Manila.
-
+* 💼 **Experience:** Former Intern at Hacktiv Colab Inc.
 ---
 
 ### 🛠️ Technical Skills
@@ -32,7 +30,6 @@ I am a motivated **Diploma in Information Technology** student at the **Polytech
 
 **Languages**<br/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
